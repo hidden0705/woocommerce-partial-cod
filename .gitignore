@@ -1,0 +1,24 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Dependencies
+node_modules/
+vendor/
+
+# Local secrets and dumps
+.env
+.env.*
+auth.json
+*.sql
+*.sql.gz
+
+# Build artifacts
+*.zip
+dist/
+
+# Logs
+*.log
